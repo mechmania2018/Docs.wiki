@@ -9,7 +9,7 @@ In a game, you and your opponent will each start at node 0.  At each turn of the
 But watch out!  There are dangerous monsters on some of the nodes of the board.  However, these monsters provide rewards when defeated.  When a monster dies, any player on the same node as the monster gains stats based on that monster's "Death Effects".  Read more about Monsters and Death Effects [here](). **TODO- add link**
 
 # Getting Started
-Once you're understand the rules, take a look at either of these repositories to get started making your bot:
+Once you understand the rules (at least a little bit), take a look at either of these repositories to get started making your bot:
 
 [C++ Starter Pack](https://github.com/mechmania2018/cpp-starter-pack)
 
