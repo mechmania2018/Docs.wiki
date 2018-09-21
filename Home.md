@@ -1,5 +1,5 @@
 # Welcome to MechMania 2018!
-This wiki should answer any of your questions about the mechanics of the game.  If anything is unclear or skipped over, feel free to ask us, either in person or through [Piazza](https://piazza.com/class/jmb3zhqla1k33i?cid=4).
+This wiki should answer any of your questions about the mechanics of the game.  If anything is unclear or skipped over, feel free to ask us, either in person or through [our Piazza](https://piazza.com/illinois/fall2018/mm2018/home).
 
 # Game Basics
 This game is played on a board which is essentially an undirected graph.  This means that there are a bunch of "nodes", or locations on the map, some of which are connected to each other.  If two nodes are connected, then players can travel between them.  Read more about the game board and player movement [here](Game-Board-and-Movement).
