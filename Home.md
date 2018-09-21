@@ -6,7 +6,7 @@ This game is played on a board which is essentially an undirected graph.  This m
 
 In a game, you and your opponent will each start at node 0.  At each turn of the game, each player must choose a stance (either rock, paper, or scissors), as well as a destination (where you want to move).  The stance you each choose determines which player deals damage to the other.  Read more about stances and PvP damage calculation [here](Player-vs.-Player-Combat).
 
-But watch out!  There are dangerous monsters on some of the nodes of the board.  However, these monsters provide rewards when defeated.  Read more about Monsters and Death Effects [here](Monsters-and-Death-Effects).
+But watch out!  There are dangerous monsters on some of the nodes of the board.  However, these monsters provide rewards when defeated through their Death Effects.  Read more about Monsters and Death Effects [here](Monsters-and-Death-Effects).
 
 # Getting Started
 Once you understand the rules (at least a little bit), take a look at either of these repositories to get started making your bot:
