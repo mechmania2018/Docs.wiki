@@ -2,7 +2,7 @@ The game board consists of 25 nodes, identified by integers 0-24, arranged and c
 ![Map with node numbers labeled](https://github.com/mechmania2018/Docs/blob/master/Capture.PNG)
 (Note: both players start the game at Node 0)
 
-For a more detailed look at the board, here is the JSON file we are using within the game: [link](https://github.com/mechmania2018/Docs/blob/master/Map.jsonhttps://github.com/mechmania2018/Docs/blob/master/Map.json)
+For a more detailed look at the board, here is the JSON file we are using within the game: [link](https://github.com/mechmania2018/Docs/blob/master/Map.json)
 (Note: In the JSON, Monsters have a "Speed" stat.  In the game, a monster's time to respawn is equal to 7 - speed.)
 
 Each player has four variables related to their movement: `location`, `destination`, `speed`, and `movement counter`.  The location of a player is simply the node they are currently at.  The destination is where the player will be going next.
