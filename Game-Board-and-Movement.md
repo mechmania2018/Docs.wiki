@@ -7,7 +7,7 @@ For a more detailed look at the board, here is the JSON file we are using within
 
 Each player has four variables related to their movement: `location`, `destination`, `speed`, and `movement counter`.  The location of a player is simply the node they are currently at.  The destination is where the player will be going next.
 
-Each player's movement counter is initially set to 7, and is decremented by 1 each turn.  When the movement counter is equal to the player's speed, the player moves to their destination, and the movement counter is reset to 7.  Thus, a player's speed determines how many turns it takes them to move from a node to another node. (Note: all movements from one node to a connected node are considered the same distance).  A player can never have a speed value greater than 5.
+Each player's movement counter is initially set to 7, and is decremented by 1 each turn.  When the movement counter is equal to the player's speed (which is initially 0), the player moves to their destination, and the movement counter is reset to 7.  Thus, a player's speed determines how many turns it takes them to move from a node to another node. (Note: all movements from one node to a connected node are considered the same distance).  A player can never have a speed value greater than 5.
 
 Each turn, each player chooses a destination.  If this destination is different from the destination they have chosen previously, the movement counter is reset.  If a player chooses a destination that is not directly connected to their current location, their destination will be set to their current location (ProTip: unless you want to just stand in one place, don't change your destination super-often).
 
