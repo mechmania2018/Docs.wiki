@@ -11,6 +11,19 @@ Each player's movement counter is initially set to 7, and is decremented by 1 ea
 
 Each turn, each player chooses a destination.  If this destination is different from the destination they have chosen previously, the movement counter is reset.  If a player chooses a destination that is not directly connected to their current location, their destination will be set to their current location (ProTip: unless you want to just stand in one place, don't change your destination super-often).
 
+# Turn Actions
+The order of events within a turn are as follows:
+
+- Players make their decisions
+
+- Movement and Monster respawning occurs
+
+- Attacks happen
+
+- Monster deaths happen (if applicable)
+
+- Player deaths happen (if applicable)
+
 # The Duel
 
 After 300 turns have elapsed, the Duel begins.  Once the Duel is in effect, both players are automatically moved to the starting node.  In addition, movement counters and monster respawn timers no longer change.  The two players must fight until only one is left standing.
